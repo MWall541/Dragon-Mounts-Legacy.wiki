@@ -5,7 +5,7 @@ Habitats are the environments that dragon eggs can adapt to, and overtime decide
 You can manipulate the habitat of a dragon egg by changing its environment around. Whether replacing blocks, dipping it in fluids, or keeping it in the dark. The list goes on.
 
 ## Biome
-Habitat ID: `"biome"`
+Habitat ID: `"biome"`  
 Parameters:
  * `"biome_tag"` - A tag consisting of biomes.
 
@@ -13,7 +13,7 @@ Biome habitats are just what the name suggests. If the egg is present in any of 
 Forest dragons use this in jungles, and Nether in thee nethers.
 
 ## Nearby Blocks
-Habitat ID: `"nearby_blocks"`
+Habitat ID: `"nearby_blocks"`  
 Parameters:
  * `"block_tag"` - A tag consisting of blocks.
 
@@ -21,7 +21,7 @@ Again, fairly self explanatory. The egg will check its surrounding blocks to see
 Ice dragons use this for snow and ice blocks.
 
 ## In Fluid
-Habitat ID: `"in_fluid"`
+Habitat ID: `"in_fluid"`  
 Parameters:
  * `"fluid_tag"` - A tag consisting of fluids.
 
@@ -29,7 +29,7 @@ The egg will check its surrounding fluids to see if they are within the tag.
 Water dragons use this for surrounding water.
 
 ## World Height
-Habitat ID: `"world_height"`
+Habitat ID: `"world_height"`  
 Parameters:
  * `"height"` - A number to describe the height the egg needs to be at, over, or under.
  * `"below"` - (Optional) true or false. Whether to check if the egg should be below the specified `"height"` or above it.
@@ -38,7 +38,7 @@ Pick a height, and if you want this egg to check BELOW this height, ensure you s
 Aether dragons use this for really high world heights.
 
 ## Light
-Habitat ID: `"light"`
+Habitat ID: `"light"`  
 Parameters:
  * `"light"` - A number to describe what light level the egg needs to be, over, or under.
  * `"below"` - (Optional) true or false. Whether to check if the egg should be below the specified `"light"` level or above it.
@@ -47,7 +47,7 @@ The egg will see if it likes to be in this light value. (Ensure you specify `"be
 Ghost dragons use this for low-light areas.
 
 ## Dragon Breath
-Habitat ID: `"dragon_breath"`
+Habitat ID: `"dragon_breath"`  
 No Parameters.
 
 The egg must be in an Area Effect Cloud consisting of Dragon Breath. This comes from the ender dragon herself, after a fireball lands.
