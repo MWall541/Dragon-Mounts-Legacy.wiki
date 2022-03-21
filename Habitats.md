@@ -5,10 +5,11 @@ Habitats are the environments that dragon eggs can adapt to, and overtime decide
 You can manipulate the habitat of a dragon egg by changing its environment around. Whether replacing blocks, dipping it in fluids, or keeping it in the dark. The list goes on.
 
 A habitat json object can look as simply as this:
-```json
+```
 {
    "type":<Habitat ID>,
-   parameters...
+   "parameter": "value",
+   "parameter2": 5
 }
 ```
 
