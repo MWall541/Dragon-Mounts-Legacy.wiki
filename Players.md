@@ -16,7 +16,7 @@ Be careful when handling the egg that the dragon herself has released to you! As
 >
 > Dragon Eggs can also be configured to spawn in treasure chests, but doesn't happen by default.
 >
-> These features can be toggled through the mods configurations. Check [here] for info on that.
+> These features can be toggled through the mods configurations. Check [Configurations](https://github.com/Kay9Unit/Dragon-Mounts-Legacy/wiki/Configurations#server) for info on that.
 
 ### Hatching
 
