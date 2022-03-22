@@ -61,3 +61,11 @@ No Parameters.
 
 The egg must be in an Area Effect Cloud consisting of Dragon Breath. This comes from the ender dragon herself, after a fireball lands.
 End dragons use this.
+
+## Picky
+Habitat ID: `"picky"`
+Parameters:
+ * `"required_habitats"` - A list of other different habitats.
+
+The Picky habitat is exactly what the name suggests it to be. The egg is *picky* on its environment and everything described MUST be satisfied in order to even be considered. For example, if a Biome habitat consisting of Ice biomes, and a Nearby Blocks habitat consisting of grass blocks, is described, the egg MUST be in an icy biome, with grass blocks near it to choose this breed.
+Ghost dragon uses this for required low light levels, and low world heights.
