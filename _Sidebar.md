@@ -1,6 +1,8 @@
 # [Home](https://github.com/Kay9Unit/Dragon-Mounts-Legacy/wiki)
 
-**Players**
+**Dragons**
 * [**Getting Started**](https://github.com/Kay9Unit/Dragon-Mounts-Legacy/wiki/Getting-Started)
 * [**Taming & Raising**](https://github.com/Kay9Unit/Dragon-Mounts-Legacy/wiki/Taming-&-Raising)
-* [**Configs**](https://github.com/Kay9Unit/Dragon-Mounts-Legacy/wiki/Configurations)
+
+**Players**
+* [**Mod Configs**](https://github.com/Kay9Unit/Dragon-Mounts-Legacy/wiki/Configurations)
