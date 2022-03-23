@@ -9,6 +9,7 @@ Dragons grow slowly with time, and incrementally. Instead of instantly maturing 
 
 > TIP: You can speed up this growth by feeding your pet meat.
 
+#### Strength
 And yes, I meant it when I said strength. Dragons will grow in both health in strength as they age. You can notice major max health differences from when it was a child to its now adult form. These attributes will increase as it ages; incrementally. Be mindful of that when your being the parent of a hormonal teenager.
 
 ___
