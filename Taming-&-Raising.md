@@ -14,4 +14,4 @@ And yes, I meant it when I said strength. Dragons will grow in both health in st
 
 ___
 
-### Now that you've raised your dragon to its fullest potential, [learn how to make your best friend your best weapon and utility, (and how to be a good owner)](https://github.com/Kay9Unit/Dragon-Mounts-Legacy/wiki/Being-a-good-owner)
+### Now that you've raised your dragon to its fullest potential, [learn how to make your best friend your best weapon and utility, (and how to be a good owner)](https://github.com/Kay9Unit/Dragon-Mounts-Legacy/wiki/Being-a-good-owner).
