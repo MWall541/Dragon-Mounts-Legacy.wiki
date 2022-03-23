@@ -1,5 +1,3 @@
-Once you've hatched your baby lizard, you probably want to be its forever parent.
-
 ## Taming
 To imprint on your new partner, **simply feed it large sums of fish (much like a wolf with bones) until it warms up to you.**  
 Be careful as baby dragons are a little feisty, and tend to roam the new world they just found themselves in.  
