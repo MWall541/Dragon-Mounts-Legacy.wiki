@@ -8,3 +8,7 @@ Raising your new lizard friend isn't all that difficult. However, they are much 
 Dragons grow slowly with time, and incrementally. Instead of instantly maturing like a *pig*, dragons will grow every inch to their adult size. You can watch as they grow in size and strength!
 
 > TIP: You can speed up this growth by feeding your pet meat.
+
+And yes, I meant it when I said strength. Dragons will grow in both health in strength as they age. You can notice major max health differences from when it was a child to its now adult form. These attributes will increase as it ages; incrementally. Be mindful of that when your being the parent of a hormonal teenager.
+
+___
