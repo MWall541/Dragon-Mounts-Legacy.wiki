@@ -13,3 +13,5 @@ Dragons grow slowly with time, and incrementally. Instead of instantly maturing 
 And yes, I meant it when I said strength. Dragons will grow in both health in strength as they age. You can notice major max health differences from when it was a child to its now adult form. These attributes will increase as it ages; incrementally. Be mindful of that when your being the parent of a hormonal teenager.
 
 ___
+
+### Now that you've raised your dragon to its fullest potential, [learn how to make your best friend your best weapon and utility, (and how to be a good owner)](https://github.com/Kay9Unit/Dragon-Mounts-Legacy/wiki/Being-a-good-owner)
