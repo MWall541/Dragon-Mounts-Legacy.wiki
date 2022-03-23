@@ -1,7 +1,5 @@
 This section of the wiki is dedicated to hatching, raising, and owning a Dragon. If you can't figure something out, or need to know how to get started, this is where you want to be.
 
-> IMPORTANT: This wiki covers content added by the BASE MOD! If you have datapacks or mods adding more content to DM:L, you need to refer to resources provided to you by the authors of those! I am not the author of such addons, therefore I do not have the information!
-
 ### Obtaining
 
 It should be mentioned that Dragon Mounts was designed to be fairly end game. So obtaining dragon eggs is relatively difficult to do and (in normal, untapped circumstances) requires the death of the ender dragon (of course, anyway, how else do you get a dragon egg?)
