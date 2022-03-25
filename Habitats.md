@@ -19,7 +19,7 @@ Parameters:
  * `"biome_tag"` - A tag consisting of biomes.
 
 Biome habitats are just what the name suggests. If the egg is present in any of the biomes in the tag, it will get a liking to that breed.
-Forest dragons use this in jungles, and Nether in thee nethers.
+Forest dragons use this in jungles, and Nether in the nether biomes.
 
 ## Nearby Blocks
 Habitat ID: `"nearby_blocks"`  
