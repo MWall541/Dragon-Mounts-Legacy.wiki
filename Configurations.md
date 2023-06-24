@@ -29,12 +29,3 @@ breed_limit = 2
 #Useful to help with mod compatability
 allow_egg_override = true
 ```
-
-## Client
-`dragonmounts-client.toml`
-```toml
-#Should flight controls use the game camera (true) or vertical keybinds? (false)
-camera_flight_controls = true
-```
-
-`camera_flight_controls` may deserve a bit more explaining, however: This options allows you to use the mouse to fly in the vertical direction you want, OR, if your not a fan of how the elytra is handled, you can use keybinds instead. To fly upwards, you can use your jump key, and to descend, DM:L introduces a keybind specifically for that. It can be found in your options, and defaults to `z`.
