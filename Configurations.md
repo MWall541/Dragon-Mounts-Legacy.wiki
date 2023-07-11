@@ -5,7 +5,7 @@ The configs have comments, and are essentially self explanatory.
 ## Server
 `dragonmounts-server.toml`
 
-To those unfamiliar, server configs are only found in the `serverconfigs` folder within your world folder. (There are mods out there to make these configs "global" but it is not my place to redirect you to those here.)
+To those unfamiliar, server configs are only found in the `serverconfigs` folder within your world folder. (Forge has a feature where you can make your configs “global” which applies them on every world. Simply place the desired configs in the `defaultconfigs` folder of your game instance.)
 
 ```toml
 #Should Ender Dragon Eggs replenish on the exit portal after a respawned dragon is deafeated?
