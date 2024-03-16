@@ -2,6 +2,8 @@ This is a visual structure of how the example addon will be packaged. This page 
 
 Please note that the guides here assume you have a somewhat advanced knowledge of Minecraft's datapack system. [If you feel that is outside of your comfort zone, please have a look at the official datapack wiki page](https://minecraft.wiki/w/Data_pack).
 
+Start by clicking on a section/file you'd like to see the structure of:
+
 > **STUB**: Some pages will be missing as I continue to work on this wiki.
 
 <pre>
