@@ -1,5 +1,9 @@
 This is a visual structure of how the example addon will be packaged. This page also serves as the main hub for the information you can find that's important to each section of the addon.
 
+Please note that the guides here assume you have a somewhat advanced knowledge of Minecraft's datapack system. [If you feel that is outside of your comfort zone, please have a look at the official datapack wiki page](https://minecraft.wiki/w/Data_pack).
+
+> **STUB**: Some pages will be missing as I continue to work on this wiki.
+
 <pre>
 <a href="../tree/master/example_addon">example_addon.jar</a>
 ├── assets  
