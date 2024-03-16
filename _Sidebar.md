@@ -1,9 +1,10 @@
-# [Home](https://github.com/Kay9Unit/Dragon-Mounts-Legacy/wiki)
+# Home
 
 ### Dragons
-* [**Eggs & Hatching**](https://github.com/Kay9Unit/Dragon-Mounts-Legacy/wiki/Eggs-&-Hatching)
-* [**Taming & Raising**](https://github.com/Kay9Unit/Dragon-Mounts-Legacy/wiki/Taming-&-Raising)
-* [**Healing & Riding**](https://github.com/Kay9Unit/Dragon-Mounts-Legacy/wiki/Being-a-good-owner)
+* **[[Eggs & Hatching|Eggs-&-Hatching]]**
+* **[[Taming & Raising|Taming-&-Raising]]**
+* **[[Healing & Riding|Being-a-good-owner]]**
 
-### Players
-* [**Mod Configs**](https://github.com/Kay9Unit/Dragon-Mounts-Legacy/wiki/Configurations)
+### Addons, Data/Resource Packs
+* **[[Low Code Addons|Low-Code-Addons]]**
+* **[[Example Addon Structure|Example-Addon-Structure]]**
