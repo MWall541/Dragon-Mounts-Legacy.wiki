@@ -19,7 +19,7 @@ Be careful when handling the egg that the dragon herself has released to you! As
 Once you have acquired the egg and have it set in a safe place, you have two options:
 
 * You can simply begin hatching right now, OR
-* You can place the egg in a designated space, or "habitat" and have it adapt to its surrounding environment. (Also known as changing the breed. More information on Habitats can be found [here])
+* You can place the egg in a designated space, or "habitat" and have it adapt to its surrounding environment. (Also known as changing the breed. More information on Habitats can be found [[here|Habitats]]
 
 Once you have your egg all warm and cozy, **you can begin hatching with a right click.**
 
