@@ -109,13 +109,9 @@ Example:
 ]
 ```
 
-> Note: A full list of the abilities can be found [[here|Abilities]]
-
 A list of habitat objects that define environments for an egg to transform into this breed if **ANY (not ALL!) are met**. If your looking to meet **ALL** conditions, you can use the `"dragonmounts:picky"` habitat type which takes in more habitat types as arguments. picky tests to make sure ALL habitats defined are met.
 
-Internally, An egg breed is chosen based on habitat using a point system. Some habitats can take in direct points to award, and some take in multipliers; it depends on the type of habitat. For example, if a habitat looks for a bunch of blocks, it will take in a point multiplier. This is because the amount of blocks present are counted to represent each point. the points are added up, and is then multiplied by the supplied multiplier, and the final result is the awarded points. Picky type awards all points added up by its arguments; It is recommended to keep points awarded by picky arguments somewhat low because of this.
-
-The most points a breed is awarded, that breed wins the decision to transform the egg into that breed. For example, if more magma blocks are present than water, fire egg wins because there are more magma blocks to award points.
+For more information and a full list of habitats, check [[here|Habitats]]
 
 ## `"ambient_sound"` (Optional)
 Defaults to: `dragonmounts:entity.dragon.ambient`
