@@ -35,7 +35,7 @@ Start by clicking on a section/file you'd like to see the structure of:
 ├── data  
 │   └── example_addon  
 │       ├── dragonmounts
-|       |   ├── cross_breeds
+|       |   ├── cross_breeding
 |       |   |   └── example_crossbreed.json
 │       │   └── dragon_breeds  
 │       │       └── <a href="The-Main-Custom-Breed-File">example_breed.json</a>
