@@ -34,7 +34,9 @@ Start by clicking on a section/file you'd like to see the structure of:
 │                       └── saddle.png  
 ├── data  
 │   └── example_addon  
-│       ├── dragonmounts  
+│       ├── dragonmounts
+|       |   ├── cross_breeds
+|       |   |   └── example_crossbreed.json
 │       │   └── dragon_breeds  
 │       │       └── <a href="The-Main-Custom-Breed-File">example_breed.json</a>
 │       ├── forge  
