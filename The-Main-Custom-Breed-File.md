@@ -113,6 +113,23 @@ A list of habitat objects that define environments for an egg to transform into 
 
 For more information and a full list of habitats, check [[here|Habitats]]
 
+## `"immunities"` (Optional)
+Defaults to: no immunities
+
+Expects: List of strings (Resource locations pointing to the desired damage types to be immune to)
+
+Example:
+```json
+  "immunities": [
+    "minecraft:cactus",
+    "minecraft:sweet_berry_bush",
+    "minecraft:dragon_breath",
+    "minecraft:magic"
+  ]
+```
+
+The list of damage types this dragon will be immune to. In this example, we assume thick scaled lizards are immune to cactus and bush thorns, as well as inherits an immunity to it's mothers dragon breath. Our custom breed however, also has an immunity to magic damage. You can find a full list of damage types on the [minecraft wiki](https://minecraft.wiki/w/Damage_type#List_of_damage_types).
+
 ## `"ambient_sound"` (Optional)
 Defaults to: `dragonmounts:entity.dragon.ambient`
 
