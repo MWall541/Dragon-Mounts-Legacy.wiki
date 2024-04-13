@@ -8,44 +8,55 @@ Start by clicking on a section/file you'd like to see the structure of:
 
 <pre>
 <a href="../tree/master/example_addon">example_addon.jar</a>
-├── assets  
-│   └── example_addon  
-│       ├── lang  
-│       │   ├── en_us.json  
-│       ├── models  
-│       │   ├── block  
-│       │   │   └── dragon_eggs  
-│       │   │       └── example_breed_dragon_egg.json  
-│       │   └── entity  
-│       │       └── dragon  
-│       │           └── breed  
-│       │               └── properties  
-│       │                   └── example.json  
-│       ├── sounds.json  
-│       └── textures  
-│           ├── block  
-│           │   ├── example_breed_dragon_egg.png  
-│           │   └── example_breed_dragon_egg.png.mcmeta  
-│           └── entity  
-│               └── dragon  
-│                   └── example_breed  
-│                       ├── body.png  
-│                       ├── glow.png  
-│                       └── saddle.png  
-├── data  
-│   └── example_addon  
-│       ├── dragonmounts
-|       |   ├── cross_breeding
-|       |   |   └── <a href="Cross-Breeding">example_crossbreed.json</a>
-│       │   └── dragon_breeds  
-│       │       └── <a href="The-Main-Custom-Breed-File">example_breed.json</a>
-│       ├── forge  
-│       │   └── loot_modifiers  
-│       │       └── global_loot_modifiers.json  
-│       └── loot_modifiers  
-│           ├── egg_chance_by_config.json  
-│           └── egg_chance_by_random.json  
-├── META-INF  
-│   └── mods.toml  
-└── pack.mcmeta
+├───assets
+│   └───example_addon
+│       │   sounds.json
+│       │
+│       ├───lang
+│       │       en_us.json
+│       │
+│       ├───models
+│       │   ├───block
+│       │   │   └───dragon_eggs
+│       │   │           example_breed_dragon_egg.json
+│       │   │
+│       │   └───entity
+│       │       └───dragon
+│       │           └───breed
+│       │               └───properties
+│       │                       example_breed.json
+│       │
+│       └───textures
+│           ├───block
+│           │       example_breed_dragon_egg.png
+│           │       example_breed_dragon_egg.png.mcmeta
+│           │
+│           └───entity
+│               └───dragon
+│                   └───example_breed
+│                           body.png
+│                           glow.png
+│                           saddle.png
+│
+├───data
+│   ├───example_addon
+│   │   ├───dragonmounts
+│   │   │   ├───cross_breeding
+│   │   │   │       <a href="Cross-Breeding">example_crossbreed.json</a>
+│   │   │   │
+│   │   │   └───dragon_breeds
+│   │   │           <a href="The-Main-Custom-Breed-File">example_breed.json</a>
+│   │   │
+│   │   └───loot_modifiers
+│   │           egg_chance_by_config.json
+│   │           egg_chance_by_random.json
+│   │
+│   └───forge
+│       └───loot_modifiers
+│               global_loot_modifiers.json
+│
+├───META-INF
+│        mods.toml
+│
+└───pack.mcmeta
 </pre>
