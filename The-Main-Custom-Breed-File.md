@@ -46,7 +46,7 @@ Expects: A map of Attribute ID's -> double values
 Example:
 ```json
 "attributes": {
-  "minecraft:generic.armor": 10.0
+  "minecraft:generic.armor": 10.0,
   "minecraft:generic.attack_damage": 12.0
 }
 ```
