@@ -50,6 +50,7 @@ Start by clicking on a section/file you'd like to see the structure of:
 │   │   └───loot_modifiers
 │   │           egg_chance_by_config.json
 │   │           egg_chance_by_random.json
+│   │           replace_first_example.json
 │   │
 │   └───forge
 │       └───loot_modifiers
