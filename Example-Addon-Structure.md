@@ -47,7 +47,7 @@ Start by clicking on a section/file you'd like to see the structure of:
 │   │   │   └───dragon_breeds
 │   │   │           <a href="The-Main-Custom-Breed-File">example_breed.json</a>
 │   │   │
-│   │   └───loot_modifiers
+│   │   └───<a href="Dragon Egg Loot Modifiers">loot_modifiers</a>
 │   │           egg_chance_by_config.json
 │   │           egg_chance_by_random.json
 │   │           replace_first_example.json
