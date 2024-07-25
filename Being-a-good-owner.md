@@ -12,7 +12,7 @@ With the wings they were born with, dragons can soar the skies and travel great 
 A mounted owner can control their flight and explore the lands with ease.
 
 However, if your not a fan of going in the direction your looking, you can instead use different ways to control the flight of your dragon.
-> For more information see the [Configs](https://github.com/Kay9Unit/Dragon-Mounts-Legacy/wiki/Configurations#client) section on how to turn on the alternative flight mode.
+> For more information see the [Configs](https://github.com/MWall541/Dragon-Mounts-Legacy/wiki/Configurations#client) section on how to turn on the alternative flight mode.
 
 ## Being an overall good owner
 If you and your dragon has gone on a treacherous journey together, battling the fiercest of beasts, it's probably taken a good number of hits during fights.  
